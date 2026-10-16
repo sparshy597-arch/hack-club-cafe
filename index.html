@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo - Order Coffee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fraunces:wght@700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Demo</div>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#book">Book a Table</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p>Welcome</p>
+      <h1>ORDER COFFEE</h1>
+    </div>
+  </div>
+
+  <section id="menu">
+    <h2>Menu</h2>
+    <div class="sub">drinks</div>
+    <div class="menu-grid">
+      <div class="drink">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=75" alt="Espresso">
+        <h3>Espresso</h3>
+        <p>pure strong coffee</p>
+        <div class="bottom"><b>$5.70</b><a href="#book">Order</a></div>
+      </div>
+      <div class="drink">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=400&q=75" alt="Americano">
+        <h3>Americano</h3>
+        <p>espresso + hot water</p>
+        <div class="bottom"><b>$4.50</b><a href="#book">Order</a></div>
+      </div>
+      <div class="drink">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=400&q=75" alt="Latte">
+        <h3>Latte</h3>
+        <p>espresso + lots of milk + foam</p>
+        <div class="bottom"><b>$4.30</b><a href="#book">Order</a></div>
+      </div>
+      <div class="drink">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=75" alt="Macchiato">
+        <h3>Macchiato</h3>
+        <p>espresso + small milk foam</p>
+        <div class="bottom"><b>$5.50</b><a href="#book">Order</a></div>
+      </div>
+      <div class="drink">
+        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=400&q=75" alt="Irish Coffee">
+        <h3>Irish Coffee</h3>
+        <p>coffee + whiskey + cream</p>
+        <div class="bottom"><b>$5.40</b><a href="#book">Order</a></div>
+      </div>
+      <div class="drink">
+        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=400&q=75" alt="Flat White">
+        <h3>Flat White</h3>
+        <p>espresso + thin milk foam</p>
+        <div class="bottom"><b>$4.20</b><a href="#book">Order</a></div>
+      </div>
+      <div class="drink">
+        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=400&q=75" alt="Lungo">
+        <h3>Lungo</h3>
+        <p>long espresso, more water</p>
+        <div class="bottom"><b>$4.80</b><a href="#book">Order</a></div>
+      </div>
+      <div class="drink">
+        <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=400&q=75" alt="Vienna Coffee">
+        <h3>Vienna Coffee</h3>
+        <p>espresso + whipped cream</p>
+        <div class="bottom"><b>$5.20</b><a href="#book">Order</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="promo">
+    <section>
+      <div>
+        <h2>New: Iced Latte</h2>
+        <p>Espresso over cold milk and ice. Smooth, light, not too strong. Our go-to on hot afternoons. Comes with your pick of vanilla, caramel or hazelnut syrup.</p>
+        <div class="price">$6.50 <s>$7.80</s></div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=500&q=80" alt="Iced latte">
+    </section>
+  </div>
+
+  <section class="book" id="book">
+    <div class="info">
+      <h2>Book a table</h2>
+      <p>Want your usual corner? Book a table in a few seconds and we'll keep it clear for you.</p>
+      <ul>
+        <li>Open daily, 8:00am - 10:00pm</li>
+        <li>24 Maple Street, Downtown</li>
+        <li>+1 (555) 214-7788</li>
+        <li>hello@demo.cafe</li>
+      </ul>
+    </div>
+
+    <form class="booking" action="#" method="post">
+      <label>Full name <input type="text" name="name" placeholder="Your name" required></label>
+      <label>Phone <input type="tel" name="phone" placeholder="+1 000 000 0000" required></label>
+      <label>Date <input type="date" name="date" required></label>
+      <label>Time <input type="time" name="time" required></label>
+      <label>Guests
+        <select name="guests">
+          <option>1 guest</option>
+          <option>2 guests</option>
+          <option>3 guests</option>
+          <option>4 guests</option>
+          <option>5+ guests</option>
+        </select>
+      </label>
+      <label>Table
+        <select name="table">
+          <option>No preference</option>
+          <option>Window seat</option>
+          <option>Indoor</option>
+          <option>Patio</option>
+          <option>Booth</option>
+        </select>
+      </label>
+      <label class="full">Special requests
+        <textarea name="notes" rows="2" placeholder="Birthday, allergies, anything we should know"></textarea>
+      </label>
+      <button class="btn" type="submit">Reserve table</button>
+    </form>
+  </section>
+
+  <section id="about">
+    <h2>Why Demo</h2>
+    <div class="sub">small batch, big flavour</div>
+    <div class="cards">
+      <div>
+        <h3>Freshly roasted</h3>
+        <p>Beans are roasted here every week and ground when you order.</p>
+      </div>
+      <div>
+        <h3>Cozy space</h3>
+        <p>Warm lights, soft seats and a good playlist. Easy to lose an hour here.</p>
+      </div>
+      <div>
+        <h3>Fast and friendly</h3>
+        <p>Order ahead, book a table or just walk in. The line moves quickly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>Common questions</h2>
+    <div class="sub">quick answers</div>
+    <details>
+      <summary>Do you take walk-ins?</summary>
+      <p>Always. Booking just guarantees a seat on busy mornings and weekends.</p>
+    </details>
+    <details>
+      <summary>Can I change my reservation?</summary>
+      <p>Yes. Call us or reply to the confirmation text at least an hour before.</p>
+    </details>
+    <details>
+      <summary>Do you have plant-based milk?</summary>
+      <p>Oat, almond and soy are available on any drink at no extra charge.</p>
+    </details>
+    <details>
+      <summary>Is there parking?</summary>
+      <p>Free street parking on Maple Street and a small lot behind the building.</p>
+    </details>
+  </section>
+
+  <div class="news">
+    <section>
+      <div>
+        <h2>Never miss a sip</h2>
+        <p>New drinks, weekly specials and events. No spam.</p>
+      </div>
+      <form action="#" method="post">
+        <input type="email" name="email" placeholder="you@email.com" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <div class="logo">Demo</div>
+    <div>&copy; 2026 Demo. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>
